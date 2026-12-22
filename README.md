@@ -7,7 +7,7 @@ A hands-on project demonstrating **NGINX** as a **reverse proxy** and **load bal
 ## 📁 Repository Structure
 
 ```
-20.NGINX/
+NGINX/
 └── nginx/
     ├── nginx.conf                  # NGINX config: upstream, SSL, reverse proxy, HTTP redirect
     ├── nginx-selfsigned.crt        # Self-signed SSL certificate
